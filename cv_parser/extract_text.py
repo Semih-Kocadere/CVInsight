@@ -1,5 +1,3 @@
-# extract_text.py
-
 import pdfplumber
 
 
